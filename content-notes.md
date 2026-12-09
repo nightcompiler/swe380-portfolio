@@ -260,7 +260,7 @@ LinkedIn additionally provides proficiency levels:
 - English — Full Professional
 - Hindi — Full Professional
 - Bengali — Elementary
-- Maithili — Limited Working
+- Maithali — Limited Working
 
 ---
 
