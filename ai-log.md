@@ -289,3 +289,15 @@ For this implementation, I used ChatGPT to prepare the final changes instead of 
 - Git diff inspection identified an unnecessary blank line at the end of the AI log.
 
 Final browser acceptance testing results will be documented separately.
+
+## Original UMGPT Conversation
+
+The original UMGPT prompts and responses are available in
+[UMGPT-conversation.md](UMGPT-conversation.md).
+
+This includes the initial source-code analysis, implementation
+planning, Commit 1 implementation recommendations, and
+Commit 2 planning.
+
+ChatGPT was used to assist with the remaining implementation
+and documentation.
