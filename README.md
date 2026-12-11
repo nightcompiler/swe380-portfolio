@@ -1,44 +1,43 @@
-# vCard - Personal portfolio
+# Raj Shekhar Sharma — Personal Portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+A responsive personal portfolio developed for SWE 380 Assignment 1 at the University of Michigan-Flint. It presents my education, experience, skills, and selected projects to potential employers and professional contacts.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+## Features
 
-## Demo
+- About, Resume, Portfolio, and Contact sections.
+- Two selected projects: CHOREOGRAPHED and Arduino Solar Tracking.
+- Responsive layout, keyboard navigation, and reduced-motion support.
+- Professional email and LinkedIn contact links.
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## Technologies
 
-## Prerequisites
+HTML, CSS, and vanilla JavaScript, with Poppins from Google Fonts and Ionicons. No backend, database, or build process is required.
 
-Before you begin, ensure you have met the following requirements:
+## Run locally
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+Install Git and Python 3, then run:
 
-## Installing vCard
-
-To install **vCard**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
+```sh
+git clone https://github.com/nightcompiler/swe380-portfolio.git
+cd swe380-portfolio
+python -m http.server 8000
 ```
 
-Windows:
+Open http://localhost:8000 in a browser. Stop the server with Ctrl+C. To review the implementation branch before merging, run `git switch feature/portfolio-personalization` before starting the server.
 
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
+## Engineering workflow
 
-## Contact
+- [Original implementation issue](https://github.com/nightcompiler/swe380-portfolio/issues/1)
+- [Feature branch](https://github.com/nightcompiler/swe380-portfolio/tree/feature/portfolio-personalization)
+- `content-notes.md`: approved professional information.
+- `ai-log.md`: AI assistance, planning, human review, and testing notes.
 
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
+UMGPT assisted with planning and implementation guidance. ChatGPT assisted with generating and refining implementation files. Changes are reviewed and tested before merging.
 
-## License
+## Limitations
 
-MIT
+The site is static and requires JavaScript for section navigation. Contact links open an email application or LinkedIn; there is no message submission service. Project cards are text-only because project images and external links were not approved. Fonts and icons depend on external services. Unused original template assets and styles remain in the repository.
+
+## Attribution and license
+
+Adapted from [vCard — Personal Portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) by codewithsadee. Copyright (c) 2022 codewithsadee. The original MIT license is preserved in [LICENSE](LICENSE).

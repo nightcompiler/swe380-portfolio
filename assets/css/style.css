@@ -551,7 +551,7 @@ main {
 .service-item-text {
   color: var(--light-gray);
   font-size: var(--fs-6);
-  font-weight: var(--fw-3);
+  font-weight: var(--fw-300);
   line-height: 1.6;
 }
 
@@ -1931,4 +1931,20 @@ textarea.form-input::-webkit-resizer { display: none; }
 .personal-project p + p { margin-top: 10px; }
 @media (min-width: 768px) {
   .personal-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Final accessibility refinements */
+.contact-info .contact-link:focus-visible,
+.article-title:focus-visible {
+  outline: 2px solid var(--orange-yellow-crayola);
+  outline-offset: 3px;
+}
+.contact-info .contact-link { overflow: visible; text-overflow: clip; }
+.info_more-btn:focus-visible { outline-offset: -4px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
