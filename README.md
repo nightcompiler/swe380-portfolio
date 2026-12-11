@@ -2,6 +2,14 @@
 
 A responsive personal portfolio developed for SWE 380 Assignment 1 at the University of Michigan-Flint. It presents my education, experience, skills, and selected projects to potential employers and professional contacts.
 
+## Live Website
+
+The portfolio is published using GitHub Pages.
+
+[Visit my live portfolio](https://nightcompiler.github.io/swe380-portfolio/)
+
+The website is deployed from the master branch and root directory.
+
 ## Features
 
 - About, Resume, Portfolio, and Contact sections.
@@ -33,6 +41,9 @@ Open http://localhost:8000 in a browser. Stop the server with Ctrl+C. To review 
 - `ai-log.md`: AI assistance, planning, human review, and testing notes.
 
 UMGPT assisted with planning and implementation guidance. ChatGPT assisted with generating and refining implementation files. Changes are reviewed and tested before merging.
+
+- [Merged pull request #2](https://github.com/nightcompiler/swe380-portfolio/pull/2)
+- `acceptance-tests.md`: Acceptance criteria, testing results, and live website verification.
 
 ## Limitations
 

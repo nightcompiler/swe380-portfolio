@@ -41,3 +41,33 @@
 - The email link requires a configured email application.
 - Some unused template assets and CSS remain in the repository.
 - GitHub Pages deployment and live website testing are pending.
+
+## GitHub Pages Deployment and Live Verification
+
+**Live website:** https://nightcompiler.github.io/swe380-portfolio/
+
+**Deployment source:** master branch, root directory
+
+**Pull request:** #2
+
+**Merge commit:** 1a6d2af
+
+| Test | Result |
+|---|---|
+| GitHub Pages deployment | Pass |
+| Public website accessibility | Pass |
+| Correct professional information | Pass |
+| Navigation functionality | Pass |
+| Both personal projects displayed | Pass |
+| CSS and icons loading | Pass |
+| Personalized favicon | Pass |
+| Email and LinkedIn links | Pass |
+| Mobile responsiveness | Pass |
+| Browser console inspection | Pass |
+| Comparison with local website | Pass |
+
+### Deployment observations
+
+The website was successfully published using GitHub Pages. I manually tested the published version and did not observe any significant differences from the local version or any new functionality issues.
+
+The existing limitations remain unchanged. The website is static, does not include a backend, and retains some unused template assets.
