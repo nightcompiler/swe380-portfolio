@@ -14,9 +14,9 @@
 |---|---|---|---|
 | AC1 | Website displays my correct name and professional title | Inspect About page and sidebar | Pass |
 | AC2 | Portfolio contains two accurate personal projects | Compare project descriptions with content-notes.md | Pass |
-| AC3 | All four navigation sections work | Click About, Resume, Portfolio, and Contact | Pending |
+| AC3 | All four navigation sections work | Click About, Resume, Portfolio, and Contact | Pass |
 | AC4 | Website works on desktop and mobile | Inspect responsive layout using Chrome DevTools | Pass |
-| AC5 | Original template personal information is removed | Review all four sections for placeholder content | Pending |
+| AC5 | Original template personal information is removed | Review all four sections for placeholder content | Pass |
 
 ## Additional Testing
 
