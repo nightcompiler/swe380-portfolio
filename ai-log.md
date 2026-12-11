@@ -148,3 +148,105 @@ ChatGPT was also used to help understand the assignment requirements, organize t
 ## Implementation and Testing Status
 
 Implementation and testing have not yet been completed. Additional AI interactions, human review decisions, test results, and corrections will be recorded as the project progresses.
+
+
+## Implementation 1 — Portfolio Identity and Navigation
+
+**Commit:** ba82151
+
+**Commit message:** Update portfolio identity and navigation
+
+**Files modified:**
+- index.html
+- assets/js/script.js
+- assets/css/style.css
+
+### Changes implemented
+
+- Replaced the original template identity with my professional information.
+- Personalized the About section.
+- Added my professional email and LinkedIn profile.
+- Removed the Blog, testimonials, clients, map, and contact form.
+- Updated JavaScript navigation and sidebar functionality.
+- Improved responsive styling and keyboard accessibility.
+
+### Human review
+
+| File | Review and correction |
+|---|---|
+| index.html | Corrected the description of RStudio because it is a development environment rather than a programming language. Removed an unnecessary figure tag. |
+| script.js | Checked navigation functionality and removed dependencies on deleted testimonial and contact form elements. |
+| style.css | Reviewed the layout using Chrome DevTools and tested mobile responsiveness. |
+| index.html | Identified trailing whitespace using git diff --check and corrected it before committing. |
+
+### Testing performed
+
+- Verified personalized identity and About content.
+- Tested navigation between the four sections.
+- Checked the browser console for JavaScript errors.
+- Tested the mobile layout at 400px and 320px widths.
+- Tested sidebar contact expansion and collapse.
+- Tested keyboard navigation using Tab and Enter.
+
+### Current limitations
+
+The Resume and Portfolio sections still contain original template content. These will be personalized in the second implementation commit.
+
+### AI assistance
+
+UMGPT provided the implementation plan and proposed code. ChatGPT assisted with assembling replacement files, reviewing changes, and guiding testing and Git operations. I applied the changes locally, performed browser testing, corrected formatting issues, and committed the reviewed files.
+
+## Implementation 2 — Human Review of AI Plan
+
+### Accepted suggestion
+
+I agreed with UMGPT's suggestion to organize my skills into categories instead of using percentage-based skill bars. This makes more sense because I do not have a specific measurement to justify those percentages.
+
+I also agreed with removing the original demonstration projects and replacing them with my two actual projects.
+
+### Revised suggestion
+
+I clarified that RStudio should be categorized as a tool rather than a programming language. I also requested that unnecessary changes to the existing CSS and assets be avoided.
+
+### Risk identified by AI
+
+UMGPT identified that removing the portfolio filters without updating the JavaScript could cause errors. I agreed that both files should be updated together and tested afterward.
+
+### Risk overlooked by AI
+
+The AI did not specifically consider whether the remaining template assets, such as the original favicon, could still contain the template's branding. I will check this during the final review.
+
+### Final decision
+
+I approved the proposed plan with minor clarifications. I will provide the latest files from Commit 1 to avoid losing previously reviewed changes. I will review and test the generated code before committing it to GitHub.
+
+## Implementation 2 — Resume and Portfolio Personalization
+
+### AI assistance
+
+UMGPT generated the implementation plan. Since UMGPT could not provide the downloadable replacement files, I used ChatGPT to generate them based on the approved plan and my latest local files.
+
+### Human review
+
+| File | AI-generated changes | Human review |
+|---|---|---|
+| index.html | Replaced demonstration content with my professional information. | Reviewed the Resume and Portfolio sections against my content notes. |
+| index.html | Replaced percentage-based skill bars with grouped skills. | Verified that RStudio was categorized under tools instead of programming languages. |
+| script.js | Removed unnecessary portfolio filtering code. | Reviewed the removal of functionality that was no longer needed. |
+| style.css | Added styling for project cards and Resume content. | Tested the desktop and mobile layouts and checked for visual issues. |
+
+### Testing results
+
+- Verified that both approved projects appear correctly.
+- Confirmed that the original demonstration projects and portfolio filters were removed.
+- Verified that the Resume contains my approved professional information.
+- Checked the desktop and mobile layouts.
+- Ran git diff --check and found no whitespace errors.
+
+### Current limitations
+
+The projects do not include images or external links because these were not provided in my approved content notes. Unused template assets and the favicon will be reviewed during the final implementation.
+
+### Final decision
+
+I approved the changes after reviewing the website and checking its layout. The original dark theme and overall template structure have been preserved.

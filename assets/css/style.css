@@ -1906,3 +1906,29 @@ textarea.form-input::-webkit-resizer { display: none; }
 @media (min-width: 1250px) {
   .avatar-initials { width: 150px; height: 150px; font-size: 44px; }
 }
+
+/* Personalized resume and portfolio */
+.resume-group { margin-bottom: 30px; }
+.resume-detail-list, .grouped-skills, .personal-project {
+  cursor: default;
+  padding: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.resume-detail-list, .grouped-skills p, .personal-project p {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+}
+.resume-detail-list li + li { margin-top: 8px; }
+.grouped-skills h4 { margin-bottom: 5px; }
+.resume .timeline-item-title, .personal-project h3 { text-transform: none; }
+.resume .timeline-text + .timeline-text { margin-top: 6px; }
+.personal-projects { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.personal-project h3 { margin-bottom: 8px; }
+.personal-project .project-meta { color: var(--vegas-gold); margin-bottom: 12px; }
+.personal-project p + p { margin-top: 10px; }
+@media (min-width: 768px) {
+  .personal-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
